@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 
-docker build -t rossedlin/nodejs:24 .
+docker build -t rossedlin/nodejs:22 .
