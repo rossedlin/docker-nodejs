@@ -2,7 +2,7 @@ version: '3.3'
 
 services:
    web:
-     image: rossedlin/nodejs:22
+     image: rossedlin/nodejs:20
      ports:
        - "3000:3000"
      volumes:

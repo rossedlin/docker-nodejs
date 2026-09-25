@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 
-docker push rossedlin/nodejs:22
+docker push rossedlin/nodejs:20

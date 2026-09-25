@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 
-docker run -it -v ${PWD}:/home/node/app -w /home/node/app rossedlin/nodejs:22 yarn install
+docker run -it -v ${PWD}:/home/node/app -w /home/node/app rossedlin/nodejs:20 yarn install
